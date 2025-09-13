@@ -1,0 +1,60 @@
+# Project root .gitignore
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.temp
+
+# Backup files
+*.backup
+*.bak
+
+# Environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Documentation build
+docs/build/
+docs/dist/
+
+# Project specific
+*.sqlite
+*.db
+
+# Docker
+docker-compose.override.yml
+
+# PM2
+.pm2/
+
+# Backup and restore
+backups/
+restore/
+
+# Local development
+local/
+dev/

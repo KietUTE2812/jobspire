@@ -1,0 +1,161 @@
+{
+  "designSystemProfile": {
+    "name": "JobSpire",
+    "version": "1.0",
+    "description": "A design system characterized by a clean, modern, and professional aesthetic with a friendly and approachable feel. It uses a spacious layout, soft color palette, and rounded shapes to create a sense of clarity and ease of use.",
+    "style": {
+      "overallFeel": "Modern, clean, professional, approachable, spacious",
+      "colorPalette": {
+        "primary": {
+          "main": "#4A6CFD",
+          "description": "A vibrant, medium blue used for primary calls-to-action, highlights, and key branding elements."
+        },
+        "secondary": {
+          "darkText": "#000000",
+          "lightText": "#555555",
+          "description": "Neutral grays and blacks for typography to ensure readability."
+        },
+        "accent": {
+          "softBlue": "#E9F0FF",
+          "highlightYellow": "#FFD166",
+          "description": "A very light blue for backgrounds and accents. A bright yellow is used sparingly for visual interest, like in the image."
+        },
+        "background": {
+          "main": "#FFFFFF",
+          "subtleGray": "#F8F9FA",
+          "description": "Predominantly white background to maintain a clean and open feel, with subtle grays for section differentiation."
+        },
+        "status": {
+          "success": "#28A745",
+          "warning": "#FFC107",
+          "error": "#DC3545"
+        }
+      },
+      "typography": {
+        "fontFamily": "Inter, sans-serif",
+        "headings": {
+          "h1": {
+            "fontSize": "48px",
+            "fontWeight": "700",
+            "color": "#000000",
+            "lineHeight": "1.2"
+          },
+          "h2": {
+            "fontSize": "32px",
+            "fontWeight": "600",
+            "color": "#000000"
+          },
+          "h3": {
+            "fontSize": "20px",
+            "fontWeight": "600",
+            "color": "#000000"
+          }
+        },
+        "body": {
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "color": "#555555",
+          "lineHeight": "1.6"
+        },
+        "links": {
+          "color": "#333333",
+          "hoverColor": "#4A6CFD",
+          "textDecoration": "none"
+        }
+      },
+      "spacing": {
+        "baseUnit": "8px",
+        "padding": "16px, 24px, 32px",
+        "margin": "16px, 24px, 32px",
+        "sectionGap": "64px"
+      },
+      "borderStyles": {
+        "radius": "8px",
+        "width": "1px",
+        "color": "#E0E0E0"
+      },
+      "shadows": {
+        "soft": "0px 4px 12px rgba(0, 0, 0, 0.05)",
+        "medium": "0px 8px 24px rgba(0, 0, 0, 0.1)"
+      }
+    },
+    "structureAndLayout": {
+      "header": {
+        "layout": "Flexbox, space-between alignment",
+        "elements": ["Logo", "Navigation Links", "CTA Button"]
+      },
+      "heroSection": {
+        "layout": "Two-column grid (text on left, image on right)",
+        "alignment": "Center-aligned content vertically"
+      },
+      "searchBar": {
+        "layout": "Horizontal flex container with input fields and a button."
+      },
+      "cardLayout": {
+        "layout": "Three-column grid for featured content.",
+        "cardStyle": "Individual cards with icon, title, and description."
+      }
+    },
+    "components": {
+      "buttons": {
+        "primary": {
+          "background": "#4A6CFD",
+          "color": "#FFFFFF",
+          "borderRadius": "8px",
+          "padding": "12px 24px",
+          "fontWeight": "600",
+          "hover": {
+            "background": "#3b5bdb"
+          }
+        },
+        "secondary": {
+          "background": "#E9F0FF",
+          "color": "#4A6CFD",
+          "borderRadius": "8px",
+          "padding": "12px 24px",
+          "fontWeight": "600"
+        },
+        "iconButton": {
+           "background": "#1A202C",
+           "color": "#FFFFFF",
+           "borderRadius": "8px",
+           "padding": "10px",
+           "hover": {
+             "background": "#2D3748"
+           }
+        }
+      },
+      "inputFields": {
+        "style": "Clean and minimal",
+        "background": "#FFFFFF",
+        "border": "1px solid #E0E0E0",
+        "borderRadius": "8px",
+        "padding": "12px 16px",
+        "focus": {
+          "borderColor": "#4A6CFD",
+          "boxShadow": "0 0 0 2px rgba(74, 108, 253, 0.2)"
+        },
+        "placeholder": {
+            "color": "#A0AEC0"
+        }
+      },
+      "cards": {
+        "style": "Elevated with soft shadow",
+        "background": "#FFFFFF",
+        "borderRadius": "12px",
+        "padding": "24px",
+        "boxShadow": "0px 4px 12px rgba(0, 0, 0, 0.05)",
+        "hover": {
+            "transform": "translateY(-4px)",
+            "boxShadow": "0px 8px 24px rgba(0, 0, 0, 0.1)"
+        }
+      }
+    },
+    "iconography": {
+      "style": "Minimalist and clean, likely custom or a consistent library like Feather Icons.",
+      "visual": "Combination of filled and outlined styles, often contained within a softly rounded square.",
+      "color": "#4A6CFD",
+      "size": "24px as a base"
+    }
+  }
+}
